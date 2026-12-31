@@ -1,19 +1,19 @@
 class Bitty < Formula
   desc "Bitty pre-alpha terminal workspace minimal correct terminal"
   homepage "https://github.com/bitty-terminal/bitty"
-  version "0.0.50"
+  version "0.0.51"
   license any_of: ["MIT", "Apache-2.0"]
 
   # Primary download source: the R2-backed CDN. The same bytes are published
   # on GitHub Releases, documented here as the fallback:
-  #   https://github.com/bitty-terminal/bitty/releases/download/v0.0.50/bitty-x86_64-apple-darwin
-  #   https://github.com/bitty-terminal/bitty/releases/download/v0.0.50/bitty-aarch64-apple-darwin
+  #   https://github.com/bitty-terminal/bitty/releases/download/v0.0.51/bitty-x86_64-apple-darwin
+  #   https://github.com/bitty-terminal/bitty/releases/download/v0.0.51/bitty-aarch64-apple-darwin
   if OS.mac? && Hardware::CPU.intel?
-    url "https://cdn.bitty.run/releases/v0.0.50/bitty-x86_64-apple-darwin"
-    sha256 "8fc3c87508a6824b85ad249ebf0b6d199644d7f1483ab77ed9dae5a1f95a2904"
+    url "https://cdn.bitty.run/releases/v0.0.51/bitty-x86_64-apple-darwin"
+    sha256 "00741a85203c42f91f11517c2d99b952d09836c83b47501a950e2847e5da5fb9"
   elsif OS.mac? && Hardware::CPU.arm?
-    url "https://cdn.bitty.run/releases/v0.0.50/bitty-aarch64-apple-darwin"
-    sha256 "5f4e854ffac93ff2f9c22545cd9c2ade264c0df6571b7a1fdd938fb718d7501a"
+    url "https://cdn.bitty.run/releases/v0.0.51/bitty-aarch64-apple-darwin"
+    sha256 "6a2760289a3ba6e8f6013448f056416345495f92e1b6c215f9fca3c347097b24"
   end
 
   def install
@@ -22,6 +22,6 @@ class Bitty < Formula
   end
 
   test do
-    assert_match "0.0.50", shell_output("#{bin}/bitty --version")
+    assert_match "0.0.51", shell_output("#{bin}/bitty --version")
   end
 end
